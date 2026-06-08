@@ -19,7 +19,13 @@
 - 🔧 **Extensible Architecture** - Modular design for easy feature additions
 - ⚡ **Performance** - Lightweight and efficient for embedded systems (tested on Raspberry Pi 3B)
 
-## 🚀 Installation
+## � System Architecture
+
+<img src="docs/images/system-architecture.png" alt="Embedded Systems Monitor Architecture" width="100%" style="border-radius: 8px; margin: 20px 0;"/>
+
+<img src="docs/images/dataflow-diagram.png" alt="Data Flow Diagram" width="100%" style="border-radius: 8px; margin: 20px 0;"/>
+
+## �🚀 Installation
 
 ### Prerequisites
 - Python 3.7 or higher
@@ -56,7 +62,18 @@
 
 For detailed setup and configuration, see **[docs/GETTING_STARTED.md](docs/GETTING_STARTED.md)**
 
-## 🛠️ Technology Stack
+## � Dashboard Interface
+
+<img src="docs/images/dashboard-screenshot.png" alt="Embedded Systems Monitor Dashboard" width="100%" style="border-radius: 8px; margin: 20px 0;"/>
+
+The web dashboard provides:
+- **System Metrics** - Real-time CPU, memory, disk, and temperature monitoring
+- **Ambient Temperature Sensor** - Live sensor readings updated every 5 seconds
+- **GPIO Control Panel** - Interactive pin toggles for LED, relay, and fan control
+- **Network Information** - IP address, uptime, and connection status
+- **System Logs** - Real-time event streaming and alerts
+
+## �🛠️ Technology Stack
 
 - **Backend**: Flask 3.0+, Python 3.7+
 - **Frontend**: HTML5, CSS3, Vanilla JavaScript
