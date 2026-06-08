@@ -1,0 +1,13 @@
+{
+  "network": {
+    "local_ip": "auto-detected",
+    "hostname": "auto-detected",
+    "domain": "local",
+    "description": "Raspberry Pi network configuration (auto-detected at runtime)"
+  },
+  "system": {
+    "model": "Raspberry Pi 3B",
+    "description": "Home dashboard and GPIO controller"
+  }
+}
+
