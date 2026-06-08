@@ -1,46 +1,69 @@
 # Embedded Systems Monitor
 
-> A modern, feature-rich web dashboard for monitoring and controlling your Raspberry Pi with GPIO support
+> A modern, feature-rich web dashboard for monitoring and controlling embedded systems with real-time sensor data, GPIO control, and IoT integration
 
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=Raspberry%20Pi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.7+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+[![Python](https://img.shields.io/badge/Python-3.7+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 ## ✨ Features
 
-- 📊 **Real-time System Monitoring** - CPU, memory, disk, network, temperature
-- ⚡ **GPIO Control** - Control GPIO pins via web interface with breadboard wiring guides
-- 📡 **MQTT/IoT Support** - Control Tasmota ESP32 devices and IoT sensors
-- 🎵 **Service Management** - Monitor and control Raspotify, Shairport-Sync
-- 🌤️ **Weather Integration** - Local weather and world clocks
-- 📱 **Mobile-Friendly** - Responsive glassmorphism UI
-- 🔧 **Extensible** - Easy to add new services and integrations
-- 📋 **Log Viewer** - Real-time system and service logs
-- ⚡ **Optimized** - Resource-efficient for Pi 3B (1GB RAM)
+- 📊 **System Monitoring** - Real-time CPU, memory, disk, and network statistics
+- 🌡️ **Sensor Integration** - Ambient temperature sensor with live data refresh (5-second intervals)
+- ⚡ **GPIO Control** - Web interface for controlling GPIO pins with interactive wiring guides
+- 📡 **MQTT/IoT Support** - Seamless integration with Tasmota ESP32 devices and IoT sensors
+- 🎵 **Service Management** - Monitor and control services like Raspotify and Shairport-Sync
+- 🌤️ **Weather & Time** - Local weather conditions and world clocks
+- 📱 **Responsive Design** - Beautiful glassmorphism UI optimized for all devices
+- 📋 **System Logs** - Real-time log viewer with alerts
+- 🔧 **Extensible Architecture** - Modular design for easy feature additions
+- ⚡ **Performance** - Lightweight and efficient for embedded systems (tested on Raspberry Pi 3B)
 
-## 🚀 Quick Start
+## 🚀 Installation
 
-```bash
-# Clone the repository
-git clone https://github.com/YOUR_USERNAME/raspberry-pi-dashboard.git
-cd raspberry-pi-dashboard
+### Prerequisites
+- Python 3.7 or higher
+- pip and virtualenv
+- Git
 
-# Create virtual environment
-python3 -m venv venv
-source venv/bin/activate
+### Setup Instructions
 
-# Install dependencies
-pip install -r requirements.txt
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/trabelssi/Embedded-Systems-Monitor.git
+   cd Embedded-Systems-Monitor
+   ```
 
-# Run development server
-python run.py
-```
+2. **Create virtual environment**
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   ```
 
-Access at: **http://localhost:5050**
+3. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-For detailed setup, see **[docs/GETTING_STARTED.md](docs/GETTING_STARTED.md)**
+4. **Run the application**
+   ```bash
+   python run.py
+   ```
 
-## 📸 Screenshots
+5. **Access the dashboard**
+   - Open your browser and navigate to: **http://localhost:5050**
+   - The dashboard will display real-time system monitoring and sensor data
+
+For detailed setup and configuration, see **[docs/GETTING_STARTED.md](docs/GETTING_STARTED.md)**
+
+## 🛠️ Technology Stack
+
+- **Backend**: Flask 3.0+, Python 3.7+
+- **Frontend**: HTML5, CSS3, Vanilla JavaScript
+- **Server**: Gunicorn, Nginx (production)
+- **IoT**: MQTT protocol, Tasmota ESP32 devices
+- **GPIO**: libgpiod interface
+- **Hardware**: Raspberry Pi (3B+/4/5), Linux-based systems
 
 <img width="1554" height="1011" alt="Screenshot 2025-11-02 at 10 13 56 PM" src="https://github.com/user-attachments/assets/4b9c8f2d-f6a0-4a76-924f-415b1113c251" />
 
@@ -230,6 +253,25 @@ If exposing to the internet:
    ```bash
    sudo ufw allow from 192.168.1.0/24 to any port 5050
    ```
+
+## 📄 License
+
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+
+**Copyright © 2026 Trabelsi Mohamed Amine**
+
+## 👨‍💻 Author
+
+**Trabelsi Mohamed Amine**
+
+- 🔗 [LinkedIn](https://linkedin.com/in/trabelsi-amine)
+- 🐙 [GitHub](https://github.com/trabelssi)
+
+---
+
+<div align="center">
+  Built with ❤️ for embedded systems enthusiasts
+</div>
 
 ## 🎯 Use Cases
 
